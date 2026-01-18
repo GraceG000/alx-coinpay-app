@@ -1,50 +1,93 @@
-# Welcome to your Expo app 👋
+# CoinPay Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📱 Project Overview
 
-## Get started
+CoinPay is a mobile application UI built with **React Native** using **Expo**, **TypeScript**, and **NativeWindCSS**.  
+This project is part of the **React Native UI Implementation Challenge** and focuses on translating a high-fidelity Figma design into a functional mobile user interface.
 
-1. Install dependencies
+The app demonstrates clean UI composition, modern React Native practices, and file-based routing using **Expo Router**.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🎯 Objective
 
-   ```bash
-   npx expo start
-   ```
+The objective of this challenge is to:
+- Understand mobile UI development using React Native
+- Accurately implement UI designs from Figma
+- Use Expo with TypeScript and NativeWindCSS
+- Build reusable components and multiple screens
+- Follow proper project structure and documentation standards
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🧩 Selected Design
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **CoinPay App** (from the provided Figma designs)
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🛠 Tech Stack
 
-```bash
-npm run reset-project
-```
+- **React Native**
+- **Expo**
+- **TypeScript**
+- **NativeWindCSS (TailwindCSS for React Native)**
+- **Expo Router**
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 📂 Project Structure
 
-To learn more about developing your project with Expo, look at the following resources:
+```text
+alx-coinpay-app/
+├── app/
+│   ├── _layout.tsx
+│   ├── index.tsx        # Onboarding Screen
+│   ├── login.tsx        # Login Screen
+│   ├── home.tsx         # Home Dashboard
+│   └── wallet.tsx       # Wallet Screen
+├── components/
+│   └── PrimaryButton.tsx
+├── assets/
+├── constants/
+├── nativewind-env.d.ts
+├── tailwind.config.js
+├── babel.config.ts
+├── app.json
+├── package.json
+└── README.md
+---
+📱 Screens Implemented
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Onboarding Screen
 
-## Join the community
+Login Screen
 
-Join our community of developers creating universal apps.
+Home Dashboard
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Wallet Screen
+
+---
+🎨 Styling
+
+Styling is handled using NativeWindCSS, which allows Tailwind-style utility classes directly in React Native components using the className prop.
+---
+⚠️ Challenges Faced
+
+Configuring NativeWind with TypeScript support
+
+Resolving className TypeScript errors using type augmentation
+
+Translating Figma spacing and typography accurately
+
+Structuring navigation using Expo Router
+---
+✅ Key Learnings
+
+Expo simplifies React Native development and routing
+
+NativeWind enables fast and consistent UI styling
+
+File-based routing improves navigation clarity
+
+Proper project structure improves maintainability
