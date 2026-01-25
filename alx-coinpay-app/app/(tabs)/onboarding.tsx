@@ -123,7 +123,7 @@ export default function OnboardingScreen() {
 
         <TouchableOpacity
           style={styles.button}
-          onPress={() => router.replace('/(tabs)/registration')}
+          onPress={() => router.replace('/(tabs)/onboarding')}
         >
           <Text style={styles.buttonText}>Next</Text>
         </TouchableOpacity>
